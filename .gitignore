@@ -1,0 +1,26 @@
+# Secrets and keys - never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+*secret*
+*credentials*
+*password*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Build outputs
+*.o
+c-version/hospital_queue_manager
+*.exe
+target/
+*.class
+*.jar
